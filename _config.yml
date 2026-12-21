@@ -1,0 +1,30 @@
+title: rattle.org
+description: An open community for Rattle, the verified systems language
+remote_theme: pages-themes/hacker@v0.2.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+url: "https://rattle.org"
+baseurl: ""
+lang: en-US
+show_downloads: false
+
+# Links used in the header and footer
+rattle_repo: https://github.com/anthropics/rattle
+contact_url: https://github.com/opendomain
+opendomain_url: https://opendomain.org
+
+nav:
+  - title: Home
+    url: /
+  - title: The language
+    url: /language/
+  - title: Why it matters for AI
+    url: /ai/
+  - title: About this domain
+    url: /domain/
+  - title: Join
+    url: /join/
+
+exclude:
+  - README.md
