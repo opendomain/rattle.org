@@ -70,9 +70,8 @@ to grow around it, and that's the gap this foundation aims to fill:
 
 ## The book and the code
 
-- [Proven Code: Learning Rattle and Formal Verification](https://github.com/opendomain/rattle-book/tree/main/web):
-  a book in progress. It is in a private repository, so only people who have been given access
-  can open it.
+- [Proven Code: Learning Rattle and Formal Verification](https://opendomain.github.io/rattle-book/):
+  a book in progress, free to read online for now.
 - [Example code for the book](https://github.com/opendomain/rattle-book-code): public, under
   Apache 2.0. The Rust examples run; the Rattle code has not been compiled yet.
 
