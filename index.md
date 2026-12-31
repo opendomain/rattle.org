@@ -74,6 +74,8 @@ to grow around it, and that's the gap this foundation aims to fill:
   a book in progress, free to read online for now.
 - [Example code for the book](https://github.com/opendomain/rattle-book-code): public, under
   Apache 2.0. The Rust examples run; the Rattle code has not been compiled yet.
+- [Rattle by Example](https://opendomain.github.io/rattle-by-example/): short runnable programs,
+  one idea at a time. A book in progress; its Rattle code has not been compiled yet.
 
 ---
 
